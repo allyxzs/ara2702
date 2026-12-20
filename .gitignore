@@ -1,0 +1,41 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.node_repl_history
+*.tgz
+
+# Logs, coverage and local output
+logs/
+*.log
+coverage/
+.nyc_output/
+dist/
+build/
+.cache/
+
+# Environment and local files
+.env
+.env.local
+.env.*.local
+*.local
